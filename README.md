@@ -1,6 +1,6 @@
 # Kouamé Poulet
 
-Application de gestion que j'ai conçue et développée pour un éleveur de San Pedro, en Côte d'Ivoire. Il tient deux fermes : l'une de poulets de chair, l'autre de poules pondeuses. L'application est en service chez lui depuis 2026.
+Application de gestion conçue et développée pour un éleveur de San Pedro, en Côte d'Ivoire. Il tient deux fermes : l'une de poulets de chair, l'autre de poules pondeuses. L'application est en service  depuis 2026.
 
 **Projet client · 2026 · React · Supabase / PostgreSQL · PWA**
 
@@ -22,7 +22,7 @@ Application de gestion que j'ai conçue et développée pour un éleveur de San 
 
 **Ce que j'ai fait.** J'ai recueilli le besoin auprès du propriétaire, modélisé la base de données, puis développé une application qui s'installe sur téléphone. Les employés saisissent leur journée en une minute ; le propriétaire suit ses stocks, ses ventes et ce que rapporte chaque lot.
 
-**La refonte de décembre 2026.** Après quelques mois d'usage, j'ai repris toute l'interface pour le téléphone : une barre d'onglets en bas de l'écran, un bouton retour qui ramène là où l'on était, un mode sombre et une visite guidée.
+**La refonte de décembre 2026.** Après quelques mois d'usage, j'ai repris toute l'interface pour le téléphone : une barre d'onglets en bas de l'écran, un mode sombre et une visite guidée.
 
 ## Les modules
 
