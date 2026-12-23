@@ -9,7 +9,7 @@ Application de gestion que j'ai conçue et développée pour un éleveur de San 
 📄 Présentation complète : [français](presentation_FR.pdf) · [English](presentation_EN.pdf)
 
 <p>
-  <img src="captures/tableau-de-bord.png" width="32%" alt="Tableau de bord">
+  <img src="captures/tableau-de-bord.png" width="32%" alt="Accueil">
   <img src="captures/saisie-du-jour.png" width="32%" alt="Saisie du jour">
   <img src="captures/bilan-par-lot.png" width="32%" alt="Bilan par lot">
 </p>
@@ -22,16 +22,18 @@ Application de gestion que j'ai conçue et développée pour un éleveur de San 
 
 **Ce que j'ai fait.** J'ai recueilli le besoin auprès du propriétaire, modélisé la base de données, puis développé une application qui s'installe sur téléphone. Les employés saisissent leur journée en une minute ; le propriétaire suit ses stocks, ses ventes et ce que rapporte chaque lot.
 
+**La refonte de décembre 2026.** Après quelques mois d'usage, j'ai repris toute l'interface pour le téléphone : une barre d'onglets en bas de l'écran, un bouton retour qui ramène là où l'on était, un mode sombre et une visite guidée.
+
 ## Les modules
 
 | Module | Contenu |
 | --- | --- |
-| Saisie du jour | Morts, aliment, œufs ramassés par calibre, température, vaccins et médicaments |
+| Saisie du jour | Morts, température, œufs ramassés par calibre, aliment, eau donnée, vaccins et médicaments |
 | Stocks | Aliment, œufs par calibre, poulets abattus ; chaque saisie et chaque vente les met à jour |
-| Ventes et paiements | Commandes modifiables, paiements en plusieurs fois, avances des clients |
+| Ventes et paiements | Commandes modifiables, paiements en plusieurs fois, avances des clients, situation de paiement envoyée en PDF |
 | Clients | Groupes de fidélité, impayés par ancienneté, ventes par quartier sur une carte |
-| Dépenses | Achats par poste et par fournisseur, aliment rattaché au lot qu'il nourrit, dépenses à venir |
-| Bilans et rappels | Bilan par lot (coût d'un poulet, ventes en gros et au détail) ; rappels de vaccins, d'échéances et de relevés oubliés |
+| Dépenses | Achats par poste et par fournisseur, aliment rattaché au lot qu'il nourrit, salaires, dépenses à venir |
+| Bilans et rappels | Bilan par lot, comparé aux cinq derniers (coût d'un poulet, ventes en gros et au détail, reste à encaisser) ; rappels de vaccins, d'échéances et de relevés oubliés |
 
 ## Ce que les données apportent à l'éleveur
 
@@ -66,7 +68,7 @@ comme une app, hébergée      déclencheurs, fonctions, RLS ;   bilan de chaque
 sur Cloudflare Pages         authentification, notifications  carnet Jupyter (pandas)
 ```
 
-En chiffres : 2 fermes, 11 écrans, 3 profils d'accès, 1 export pour l'analyse.
+En chiffres : 2 fermes, 12 écrans, 3 profils d'accès, 1 export pour l'analyse.
 
 ## La suite
 
